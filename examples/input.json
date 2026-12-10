@@ -1,0 +1,20 @@
+{
+  "ceiling_cents": 100000,
+  "events": [
+    {
+      "order": "a",
+      "kind": "commit",
+      "cents": 80000
+    },
+    {
+      "order": "a",
+      "kind": "invoice",
+      "cents": 30000
+    },
+    {
+      "order": "a",
+      "kind": "release",
+      "cents": 10000
+    }
+  ]
+}

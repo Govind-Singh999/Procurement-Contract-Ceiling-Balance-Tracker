@@ -1,0 +1,9 @@
+{
+  "ceiling_cents": 100000,
+  "committed_cents": 70000,
+  "invoiced_cents": 30000,
+  "open_commitment_cents": 40000,
+  "available_cents": 30000,
+  "peak_committed_cents": 80000,
+  "breach_event_indices": []
+}

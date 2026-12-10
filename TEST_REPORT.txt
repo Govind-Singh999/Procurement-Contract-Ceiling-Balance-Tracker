@@ -1,0 +1,16 @@
+Python 3.13.5 | Local regression execution
+test_balance (test_main.Tests.test_balance) ... ok
+test_breach (test_main.Tests.test_breach) ... ok
+test_cli_bad_json (test_main.Tests.test_cli_bad_json) ... ok
+test_cli_demo (test_main.Tests.test_cli_demo) ... ok
+test_duplicate_order (test_main.Tests.test_duplicate_order) ... ok
+test_invoice_no_double_count (test_main.Tests.test_invoice_no_double_count) ... ok
+test_open (test_main.Tests.test_open) ... ok
+test_over_invoice (test_main.Tests.test_over_invoice) ... ok
+test_over_release (test_main.Tests.test_over_release) ... ok
+test_peak (test_main.Tests.test_peak) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.981s
+
+OK
